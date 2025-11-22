@@ -1,0 +1,16 @@
+./sorter IterativeMergeSort 5
+./sorter IterativeMergeSort 10
+./sorter IterativeMergeSort 25
+./sorter IterativeMergeSort 50
+./sorter IterativeMergeSort 100
+./sorter IterativeMergeSort 250
+./sorter IterativeMergeSort 500
+./sorter IterativeMergeSort 1000
+./sorter IterativeMergeSort 2500
+./sorter IterativeMergeSort 5000
+./sorter IterativeMergeSort 10000
+./sorter IterativeMergeSort 25000
+./sorter IterativeMergeSort 50000
+./sorter IterativeMergeSort 100000
+./sorter IterativeMergeSort 250000
+./sorter IterativeMergeSort 500000

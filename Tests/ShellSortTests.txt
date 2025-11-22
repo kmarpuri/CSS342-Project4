@@ -1,0 +1,16 @@
+./sorter ShellSort 5
+./sorter ShellSort 10
+./sorter ShellSort 25
+./sorter ShellSort 50
+./sorter ShellSort 100
+./sorter ShellSort 250
+./sorter ShellSort 500
+./sorter ShellSort 1000
+./sorter ShellSort 2500
+./sorter ShellSort 5000
+./sorter ShellSort 10000
+./sorter ShellSort 25000
+./sorter ShellSort 50000
+./sorter ShellSort 100000
+./sorter ShellSort 250000
+./sorter ShellSort 500000

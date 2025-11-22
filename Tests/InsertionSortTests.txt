@@ -1,0 +1,16 @@
+./sorter InsertionSort 5
+./sorter InsertionSort 10
+./sorter InsertionSort 25
+./sorter InsertionSort 50
+./sorter InsertionSort 100
+./sorter InsertionSort 250
+./sorter InsertionSort 500
+./sorter InsertionSort 1000
+./sorter InsertionSort 2500
+./sorter InsertionSort 5000
+./sorter InsertionSort 10000
+./sorter InsertionSort 25000
+./sorter InsertionSort 50000
+./sorter InsertionSort 100000
+./sorter InsertionSort 250000
+./sorter InsertionSort 500000

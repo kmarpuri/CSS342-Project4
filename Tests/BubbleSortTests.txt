@@ -1,0 +1,16 @@
+./sorter BubbleSort 5
+./sorter BubbleSort 10
+./sorter BubbleSort 25
+./sorter BubbleSort 50
+./sorter BubbleSort 100
+./sorter BubbleSort 250
+./sorter BubbleSort 500
+./sorter BubbleSort 1000
+./sorter BubbleSort 2500
+./sorter BubbleSort 5000
+./sorter BubbleSort 10000
+./sorter BubbleSort 25000
+./sorter BubbleSort 50000
+./sorter BubbleSort 100000
+./sorter BubbleSort 250000
+./sorter BubbleSort 500000

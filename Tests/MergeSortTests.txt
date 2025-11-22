@@ -1,0 +1,16 @@
+./sorter MergeSort 5
+./sorter MergeSort 10
+./sorter MergeSort 25
+./sorter MergeSort 50
+./sorter MergeSort 100
+./sorter MergeSort 250
+./sorter MergeSort 500
+./sorter MergeSort 1000
+./sorter MergeSort 2500
+./sorter MergeSort 5000
+./sorter MergeSort 10000
+./sorter MergeSort 25000
+./sorter MergeSort 50000
+./sorter MergeSort 100000
+./sorter MergeSort 250000
+./sorter MergeSort 500000
